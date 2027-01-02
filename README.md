@@ -20,15 +20,17 @@
 - CPU 多核：官方 CpuTscSync 1.1.2，逻辑核 14
 - 独显加速：NullMoth，Tahoe 需 MacPro7,1 SMBIOS
 - Wi-Fi、电池、触控板双指滚动
+- 蓝牙搜耳机、声音外放与蓝牙耳机播放（2026-12-30 实测正常）
+- 中文拼音输入法（系统自带添加）
 - Tahoe 升级：`revpatch=sbvmm` + RestrictEvents，SecureBootModel Disabled；升级时 1401 会加 `-nvoff` 关显卡，装完必须删掉，否则每次开机显卡都被关
 
 ## 待修
-- 声音（SimpleHDA，alcid=100）、摄像头/麦克风、蓝牙搜不到耳机、亮度调节、睡眠
+- 摄像头/麦克风、亮度调节、睡眠、右侧数字小键盘（VoodooPS2 已知问题）
 
 ## 使用说明
 `EFI/OC/config.plist` 已脱敏：序列号、MLB、UUID、ROM 全部清空。使用前必须用 GenSMBIOS 为 MacPro7,1 生成自己的一套，**不要用别人的序列号**。
 
-完整 EFI（Kexts/ACPI/Drivers）需从本机 ESP 复制，复制后务必检查不要带入个人序列号与日志。
+完整脱敏 EFI（Kexts / ACPI / Drivers / config.plist）已打包在 [Release v1.0](https://github.com/yanxunyuyu/Legion-Y7000-IRX9-Hackintosh/releases/tag/v1.0)，下载 `Legion-Y7000-IRX9-EFI-v1.0-Tahoe.zip` 即可。
 
 ## 免责声明
 仅供学习交流，刷机/改引导有风险，先备份。
