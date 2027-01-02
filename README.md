@@ -27,6 +27,9 @@
 ## 待修
 - 摄像头/麦克风、亮度调节、睡眠、右侧数字小键盘（VoodooPS2 已知问题）
 
+## 安装教程
+照着做版：[INSTALL.md](INSTALL.md)（分区、BIOS、放 EFI、装系统、显卡驱动、升级 Tahoe、常见问题）
+
 ## 使用说明
 `EFI/OC/config.plist` 已脱敏：序列号、MLB、UUID、ROM 全部清空。使用前必须用 GenSMBIOS 为 MacPro7,1 生成自己的一套，**不要用别人的序列号**。
 
